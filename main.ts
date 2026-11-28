@@ -47,7 +47,10 @@ try {
   console.error(refusalReport(out, caps, err));
   process.exitCode = 1;
 }
+logBuild(out);
 
+// Ember Deals build: same hand-in flow, with a build log line the agent added.
+function logBuild(dir) { console.log(`ember-deals: dossier + app/ + screenshots/ written to ${dir}`); }
 // ---- dossier refusals: this block is the same in every make.fun site kit's main.ts ----
 
 /**

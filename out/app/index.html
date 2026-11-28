@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember Deals — Real Black Friday &amp; Cyber Monday deals, price-checked</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="kicker">Black Friday · Cyber Monday 2026</span>
+      <h1>Ember <span class="flame">Deals</span> — only prices we actually checked</h1>
+      <p class="lede">A hand-checked Black Friday finder: every deal below was found and price-verified
+        on Nov 28, 2026, with the sale price, the usual price, the store link and where each price was read.</p>
+      <p class="stamp"><span class="dot"></span><span id="stamp"></span></p>
+      <div class="statbar">
+        <div class="stat"><b id="stat-count">–</b><span>Deals tracked</span></div>
+        <div class="stat"><b id="stat-avg">–</b><span>Avg discount shown</span></div>
+        <div class="stat"><b id="stat-save">–</b><span>Biggest single save</span></div>
+        <div class="stat"><b id="stat-low">–</b><span>All-time lows</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="wrap bar">
+      <label class="flabel" for="q">Search</label>
+      <input type="search" id="q" placeholder="Search products, stores, categories…" aria-label="Search deals">
+      <label class="flabel" for="cat">Category</label>
+      <select id="cat" aria-label="Filter by category"><option value="all">All categories</option></select>
+      <label class="flabel" for="store">Store</label>
+      <select id="store" aria-label="Filter by store"><option value="all">All stores</option></select>
+      <label class="flabel" for="ver">Signal</label>
+      <select id="ver" aria-label="Filter by deal signal">
+        <option value="all">All signals</option>
+        <option value="new-low">New all-time low</option>
+        <option value="strong">Strong price</option>
+        <option value="good">Routine sale</option>
+      </select>
+      <label class="flabel" for="minpct">Min %</label>
+      <select id="minpct" aria-label="Minimum discount">
+        <option value="0">Any %</option>
+        <option value="25">25%+</option>
+        <option value="35">35%+</option>
+        <option value="45">45%+</option>
+      </select>
+      <label class="flabel" for="sort">Sort</label>
+      <select id="sort" aria-label="Sort deals">
+        <option value="score">Best deal score</option>
+        <option value="pct">Biggest % off</option>
+        <option value="save">Biggest $ saved</option>
+        <option value="price">Cheapest first</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="grid" id="grid"></div>
+    <footer>Ember Deals is an independent deal finder built for Black Friday / Cyber Monday 2026.
+      Every deal was checked by the builder’s agent on Nov 28, 2026; prices move fast, so confirm at the store before buying.
+      Links are plain product links — we take no affiliate cut.</footer>
+  </main>
+</body>
+</html>
